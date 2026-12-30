@@ -1,6 +1,6 @@
 # dapox
 
-This repository holds dapox, a dependency-free Python helper that makes redirect diff on HTTP exchanges predictable.
+dapox now covers tigekel, rizuzik and pudarib, and it is still the one small tool for this job that is easy to read and test.
 
 dapox: compact http utility for redirect diff (python)
 
