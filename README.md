@@ -1,6 +1,6 @@
 # pizif
 
-pizif checks environment files for export count problems and prints a short, stable report you can diff in CI.
+pizif now covers nezupos, milimup and fitibis, and it is still the one small tool for this job that is easy to read and test.
 
 pizif: compact env utility for export count (typescript)
 
